@@ -1,0 +1,1 @@
+# STM32Fx configuration library GD23Z
