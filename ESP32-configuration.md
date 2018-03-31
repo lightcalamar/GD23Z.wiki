@@ -1,11 +1,14 @@
 # ESP32 configuration
 
-VSPI pin configuration, where your ESP32 will work;
+**VSPI pin configuration, where your ESP32 will work**;
+
 
 ![NodeMCU-32s](https://camo.githubusercontent.com/525948d41d517079b3e513dd24c6758cae0909a7/68747470733a2f2f63646e2e696e73747275637461626c65732e636f6d2f464f4c2f59574c492f4a454f494c5135552f464f4c59574c494a454f494c5135552e4c415247452e6a7067)
 
 
-MISO  =  GPIO19  (19)
-MOSI  =  GPIO23  (23)
-SCLK  =  GPIO18  (18)
-CS    =   GPIO5   (5)
+
+1. MISO  =  GPIO19  (19)
+2. MOSI  =  GPIO23  (23)
+3. SCLK  =  GPIO18  (18)
+4. CS    =   GPIO5   (5)
+
