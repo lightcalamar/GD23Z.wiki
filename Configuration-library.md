@@ -1,4 +1,4 @@
-# Configutation library
+# Configuration library
 
 ## Define pins
 
