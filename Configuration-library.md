@@ -81,3 +81,12 @@ Default is 1
 `#endif`
 
 For FT80x memory limit is 256KBytes, FT81X limit up memory is 1MBytes
+
+
+### Orientation screen
+
+Default 0
+
+`#define ORIENTACION        0  // 0, 1, 2, 3, FT81X`
+
+Only applicable to FT81x models, you can choose 4 modes.
