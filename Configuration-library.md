@@ -41,4 +41,8 @@ Default pin;
 
 `#define SD_PIN      PA11 //SPI2   F767ZI`
 (This pin defines CS for the microSD reader)
-This ejemple for STM32F767, for other boards, check your definition of the file generated in your STM32GENERIC, for example; /home/arduino-1.8.5/hardware/STM32GENERIC/STM32/system/STM32F4/ and here you will find the defined pins
+This ejemple for STM32F767,
+
+ for other boards, check your definition of the file generated in your STM32GENERIC, for example; /home/arduino-1.8.5/hardware/STM32GENERIC/STM32/system/STM32F4/ and here you will find the defined pins.
+
+Choose the file of your boards and examine the pins of SPI1 and SPI2
