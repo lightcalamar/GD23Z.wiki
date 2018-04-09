@@ -7,7 +7,7 @@ Depending on your MCU and screen type you will have to modify some parameters.
 
 The screen only defines the type of chip and its rotation, are the two most important points. It will be documented by default pins
 
-## For Arduino UNO, MEGA, Due, Teensy 2 Teensy 3/5-6
+## For Arduino UNO, MEGA, Due, Teensy 2 and Teensy 3/5-6
 Default pin;
 
 `#define CS         10  // Riverdi NHD`
